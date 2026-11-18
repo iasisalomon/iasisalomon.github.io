@@ -16,9 +16,18 @@ gallery:
   - src: "/images/gallery/anviz-cloud-sync/changes.webp"
     alt: "Changes screen with the unified log of modifications"
     caption: "Changes: records and people in one log, with reason, status and author"
+  - src: "/images/gallery/anviz-cloud-sync/shifts-review.webp"
+    alt: "Shifts screen scrolled to the list of shifts to review, with missing exits, missing entries and double punches"
+    caption: "To review: shifts missing an entry or exit, or punched twice, with a button to create the missing record"
+  - src: "/images/gallery/anviz-cloud-sync/person-edit.webp"
+    alt: "Side panel to edit a person: full name, group, name on the clock, card, admin and PIN"
+    caption: "Editing a person: the full name saves at once; the rest is queued for the clock"
+  - src: "/images/gallery/anviz-cloud-sync/records-light.webp"
+    alt: "Records screen in the light theme"
+    caption: "Light theme"
 ---
 
-*Names, ID numbers, emails, the device serial and file paths in the screenshots have been replaced with fictitious ones. The dashboard itself is in Spanish, so its screenshots are too.*
+*The screenshots come from a test database filled with fictitious data: names, ID numbers, emails, cards and the device are all made up. The dashboard itself is in Spanish, so its screenshots are too.*
 
 ## The problem
 

@@ -16,9 +16,18 @@ gallery:
   - src: "/images/gallery/anviz-cloud-sync/changes.webp"
     alt: "Pantalla Cambios con el registro unificado de modificaciones"
     caption: "Cambios: registros y prestadores en un solo log, con motivo, estado y autor"
+  - src: "/images/gallery/anviz-cloud-sync/shifts-review.webp"
+    alt: "Pantalla Turnos en la lista de turnos a revisar, con egresos e ingresos faltantes y dobles marcaciones"
+    caption: "A revisar: turnos sin ingreso, sin egreso o con doble marcación, con un botón para crear el registro que falta"
+  - src: "/images/gallery/anviz-cloud-sync/person-edit.webp"
+    alt: "Panel lateral para editar un prestador: nombre completo, grupo, nombre en el reloj, tarjeta, admin y clave"
+    caption: "Editar un prestador: el nombre completo se guarda al instante; lo demás queda en cola para el reloj"
+  - src: "/images/gallery/anviz-cloud-sync/records-light.webp"
+    alt: "Pantalla Registros en tema claro"
+    caption: "Tema claro"
 ---
 
-*En las capturas, los nombres, los números de documento, los correos, el número de serie del equipo y las rutas de archivos se reemplazaron por otros ficticios.*
+*Las capturas son de una base de prueba con datos ficticios: los nombres, los números de documento, los correos, las tarjetas y el equipo son inventados.*
 
 ## El problema
 
