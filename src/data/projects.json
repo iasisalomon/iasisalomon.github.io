@@ -292,6 +292,52 @@
     "status": "practice"
   },
   {
+    "slug": "personnel-portal",
+    "title": {
+      "en": "Personnel Portal",
+      "es": "Portal de personal"
+    },
+    "description": {
+      "en": "The access-clock dashboard worked, so it grew into a company portal: people records, onboarding, permissions, time tracking and an auditable history, built with Vue and Quasar, an Express API on Cloudflare Workers and Supabase.",
+      "es": "El panel del reloj de accesos funcionó, así que creció hasta ser el portal de la empresa: fichas de personas, onboarding, permisos, control horario e historial auditable, con Vue y Quasar, una API Express en Cloudflare Workers y Supabase."
+    },
+    "image": "/images/gallery/personnel-portal/home.webp",
+    "date": "2026-12-01",
+    "category": "software-engineering",
+    "skills": [
+      "Vue 3",
+      "Quasar",
+      "Express",
+      "Cloudflare Workers",
+      "Supabase",
+      "PostgreSQL"
+    ],
+    "links": [],
+    "featured": true,
+    "card": {
+      "tag": {
+        "en": "Internal platform · People and time",
+        "es": "Plataforma interna · Personas y horarios"
+      },
+      "imageAlt": {
+        "en": "Portal home with hours worked, shifts, items to resolve and a chart of hours per day",
+        "es": "Inicio del portal con horas trabajadas, turnos, pendientes y un gráfico de horas por día"
+      },
+      "facts": {
+        "label": "Stack",
+        "items": [
+          "Vue 3",
+          "Cloudflare Workers",
+          "Supabase"
+        ]
+      },
+      "ctaLabel": {
+        "en": "Read the case study",
+        "es": "Leer el caso de estudio"
+      }
+    }
+  },
+  {
     "slug": "anviz-cloud-sync",
     "title": "Anviz Cloud Sync",
     "description": {
