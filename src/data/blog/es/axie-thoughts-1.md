@@ -1,6 +1,6 @@
 ---
 title: "Reflexiones sobre Axie Infinity 1: economía y valor"
-description: "¿Por qué parece que el SLP no encuentra su piso?"
+description: "Por qué el SLP parece no encontrar su piso, y qué tienen que ver la inflación, los incentivos y los sumideros de monedas."
 pubDate: 2022-01-09
 heroImage: "/images/blog/axie-infinity-land-v1.webp"
 category: "business"
@@ -19,7 +19,7 @@ Saqué algunos puntos del mensaje y reescribí lo literal con el sentimiento con
 -   Va a haber consecuencias graves si no corrigen ya la tokenomics.
 -   Que Binance y otros nombres grandes invirtieran nos dio una falsa sensación de seguridad; estamos invirtiendo porque somos tontos.
 
-**_Tené en cuenta que esta es mi opinión y no representa de ninguna manera a Axie Infinity ni a Sky Mavis._**
+**_Cuando escribí esto trabajaba en Sky Mavis. Las opiniones son mías y no representan de ninguna manera a Axie Infinity ni a Sky Mavis._**
 
 ## Las decisiones financieras y ser humanos
 
@@ -33,7 +33,7 @@ Crear un proyecto tan grande y ambicioso como Axie es difícil. El proyecto expl
 
 ## Las economías inflacionarias y cómo manejarlas
 
-Cuando la oferta de una moneda supera su demanda, o la emisión es demasiado alta, o la gente pierde la confianza en la moneda, o las dos cosas. Las economías inflacionarias eran raras en el mundo hasta la pandemia, con la que vemos una inflación récord del 6% en Estados Unidos. América Latina tiene una larga historia de economías inflacionarias. Hoy Venezuela y Argentina encabezan el ranking mundial de inflación anual, con 686,4% y 60% respectivamente. Salir de una economía inflacionaria es difícil. Requiere acciones, confianza e incentivos. La solución más efectiva que se me ocurre en los juegos (de nuevo, es mi opinión) son los sumideros de monedas: mecanismos que queman monedas. Son una solución de incentivos al problema: ofrecen algo nuevo, exclusivo y muy escaso a cambio de una gran cantidad de SLP, y reducen drásticamente la cantidad en circulación. Se aplicó con éxito en World of Warcraft, que entregaba monturas a cambio de oro. El problema de este método es que requiere desarrollo del juego y, por lo tanto, tiempo. Este tipo de soluciones van a llegar (Battles v2, el gameplay de Land), pero como usuarios tenemos que entender que hace falta paciencia hasta que estén listas.
+Cuando la oferta de una moneda supera su demanda, es porque la emisión es demasiado alta, porque la gente perdió la confianza en ella, o por las dos cosas. Las economías inflacionarias eran raras en el mundo hasta la pandemia, con la que vemos una inflación récord del 6% en Estados Unidos. América Latina tiene una larga historia de economías inflacionarias. Hoy Venezuela y Argentina encabezan el ranking mundial de inflación anual, con 686,4% y 60% respectivamente. Salir de una economía inflacionaria es difícil. Requiere acciones, confianza e incentivos. La solución más efectiva que se me ocurre en los juegos (de nuevo, es mi opinión) son los sumideros de monedas: mecanismos que queman monedas. Son una solución de incentivos al problema: ofrecen algo nuevo, exclusivo y muy escaso a cambio de una gran cantidad de SLP, y reducen drásticamente la cantidad en circulación. Se aplicó con éxito en World of Warcraft, que entregaba monturas a cambio de oro. El problema de este método es que requiere desarrollo del juego y, por lo tanto, tiempo. Este tipo de soluciones van a llegar (Battles v2, el gameplay de Land), pero como usuarios tenemos que entender que hace falta paciencia hasta que estén listas.
 
 Mientras tanto, protegerte de la inflación depende de vos. En una economía inflacionaria, tenés que evaluar qué se percibe como más valioso, o lo será en el futuro, y cambiar el activo menos valioso por uno más valioso. Esto es porque es inevitable que el activo más débil valga menos en cada "sueldo". Voy a ser muy honesto con esto: confío menos en los pesos argentinos que en el SLP. Así que cambiaría con gusto todos mis pesos por SLP. Solo tengo pesos cuando los necesito estrictamente.
 Lo mismo vale para la economía de Axie. Si considerás que el SLP es hoy el activo más débil, tenés Katana para cambiarlo por el que te parezca más valioso. O podés ir a Binance y vender SLP por USDT u otras stablecoins. Lo concreto es que, si vendés SLP mes a mes, te estás protegiendo de la inflación. Tenés que romper con la expectativa de que el próximo "sueldo" va a ser igual al anterior. Ese es tu deseo, no la realidad de la situación. Solo sabé que esto no va a ser así para siempre. Los problemas inflacionarios se resisten al cambio cuando no todas las partes quieren que terminen. En este caso, a todas las partes les conviene que termine, y cuando eso pasa, creeme, termina.

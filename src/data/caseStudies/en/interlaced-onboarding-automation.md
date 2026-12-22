@@ -1,12 +1,12 @@
 ---
 role: "Automation Engineer (contract)"
 timeframe: "Apr–Dec 2025"
-outcome: "Automated client onboarding from support-ticket intake through Google Workspace provisioning, notifications, retries, and human escalation — saving an estimated 30 minutes per onboarding."
+outcome: "Automated user onboarding from support-ticket intake through Google Workspace provisioning, notifications, retries, and human escalation — saving an estimated 30 minutes per new user."
 ---
 
 ## The challenge
 
-New-client onboarding required repeated manual setup and follow-up. Each onboarding took an estimated 30 minutes of manual work, and failures needed a clear path to a person.
+Onboarding each new user required repeated manual setup and follow-up. Each one took an estimated 30 minutes of manual work, and failures needed a clear path to a person.
 
 ## My role
 
@@ -20,4 +20,4 @@ I owned the design, delivery, and maintenance of operational workflows end to en
 
 ## Outcome
 
-The automated flow saves an estimated **30 minutes per onboarding** while keeping exceptions visible and recoverable by the support team.
+The automated flow saves an estimated **30 minutes per new user** while keeping exceptions visible and recoverable by the support team.

@@ -23,7 +23,7 @@ const alternates = everyLocale('/projects/');
 const projects = await getWorkArchive(lang);
 
 // Filter tabs, one per area that has projects: real links
-// (/projects/?area=…) so they work without JavaScript.
+// (/projects/?area=…). Without JavaScript they open the full list, unfiltered.
 const archive = localePath(lang, '/projects/');
 const filters = [
   { id: 'all', label: t('nav.all'), href: archive },

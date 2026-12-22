@@ -32,15 +32,15 @@
     "statsLabel": "Resultados destacados",
     "statTeam": "personas contratadas, incorporadas y sin bloqueos",
     "statCrewHours": "horas de equipo programadas en un solo mes",
-    "statOnboarding": "de trabajo manual automatizado en cada onboarding"
+    "statOnboarding": "de trabajo manual automatizado en cada alta de usuario"
   },
   "about": {
     "title": "Sobre mí",
     "lead": "La mayoría de los problemas de delivery empiezan en los traspasos: responsabilidades difusas, decisiones lentas y trabajo manual que vuelve una y otra vez. Hago que esos flujos sean visibles, tengan dueño y sean más fáciles de operar.",
     "approach": "Mapeo cómo se mueve el trabajo de verdad, le doy un responsable a cada paso y automatizo lo que se repite. Mi base en ingeniería y QA me permite dimensionar el trabajo y negociar prioridades con desarrolladores; la IA se encarga de clasificar, redactar y resumir para que el equipo se enfoque en los problemas difíciles.",
     "proofLabel": "Lo que vas a encontrar acá",
-    "proofWork": "Tres casos de estudio con resultados: un reloj de control de accesos llevado a la nube con costo mensual cero, una plataforma con IA para geriátricos y una automatización de onboarding que ahorra ~{minutes} minutos por cada ingreso.",
-    "proofEngineering": "Ingeniería práctica: deploys, desafíos técnicos y proyectos de práctica, con código que podés abrir.",
+    "proofWork": "Casos de estudio con resultados: un portal de empresa que nació de un reloj de accesos, una plataforma con IA para geriátricos y una automatización que ahorra ~{minutes} minutos por usuario nuevo.",
+    "proofEngineering": "Ingeniería práctica: deploys privados, y desafíos técnicos y proyectos de práctica con código que podés abrir.",
     "proofReferences": "Recomendaciones de directores, un CEO y compañeros de los equipos donde trabajé."
   },
   "experience": {
@@ -67,7 +67,7 @@
   },
   "writing": {
     "title": "Blog",
-    "subtitle": "Ensayos y reflexiones de años anteriores; cada artículo muestra su fecha original.",
+    "subtitle": "Ensayos sobre tecnología, negocios y sociedad.",
     "readArticle": "Leer artículo",
     "viewAll": "Ver todos los artículos"
   },
@@ -148,6 +148,7 @@
     "role": "Rol",
     "when": "Cuándo",
     "stack": "Stack",
+    "skills": "Habilidades",
     "photos": "Fotos",
     "photoAlt": "Foto de {title}",
     "viewer": "Visor de fotos",
@@ -173,7 +174,6 @@
     "heading": "Página no encontrada",
     "lead": "Esta página no existe o cambió de lugar. Alguno de estos links te puede llevar a donde ibas:",
     "home": "Inicio",
-    "caseStudies": "Casos de estudio",
     "blog": "Blog"
   }
 }

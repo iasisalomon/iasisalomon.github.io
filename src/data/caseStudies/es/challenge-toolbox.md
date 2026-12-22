@@ -16,14 +16,13 @@ Es una consigna más completa de lo que parece: abarca la ingesta de datos, una 
 
 ## Cómo lo encaré
 
-- **Backend (Node.js)**: descargué y parseé los CSV de la API externa, con la lógica de transformación aislada para poder razonarla y testearla sin depender del transporte.
+- **Backend (Node.js)**: descarga cada CSV de la API externa, descarta las líneas mal formadas y las descargas fallidas, y entrega los datos limpios en JSON, con un filtro opcional por nombre de archivo. Testeado con Mocha y Chai.
 - **Frontend (React + Redux)**: modelé los datos procesados en un store de estado predecible, para que la interfaz se mantuviera sincronizada a medida que llegaban los datos.
-- **DevOps (Docker)**: puse la aplicación en contenedores para que el entorno fuera reproducible y empezar a trabajar fuera un solo comando en lugar de una lista de pasos.
+- **DevOps (Docker)**: la API y el frontend tienen cada uno su configuración de Docker, así que cualquiera de los dos arranca con un solo comando.
 
 ## Qué demuestra
 
 - Soltura en todo el stack (capa de datos, API, manejo de estado e interfaz) y no en una sola capa.
 - Una preferencia por la **reproducibilidad**: contenedores desde el principio, no agregados al final.
-- Separar responsabilidades (transporte, transformación y presentación) para que cada parte siga siendo simple.
 
 **Código:** [github.com/iasisalomon/challenge_toolbox](https://github.com/iasisalomon/challenge_toolbox)

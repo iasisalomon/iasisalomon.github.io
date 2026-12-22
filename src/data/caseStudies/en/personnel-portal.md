@@ -83,4 +83,4 @@ The front end (Vue 3 and Quasar) and the API (Express) are two Cloudflare Worker
 | Tests | Vitest, with in-memory Postgres (PGlite) |
 | Development | Assisted with Claude Code |
 
-The people and clock modules are done, with around 400 tests across the API and front end. Training and SOW modules are planned and not built yet.
+The people and clock modules are done, with around 400 tests across the API and front end. Modules for training and statements of work are planned, not built yet.

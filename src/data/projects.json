@@ -298,8 +298,8 @@
       "es": "Portal de personal"
     },
     "description": {
-      "en": "The access-clock dashboard worked, so it grew into a company portal: people records, onboarding, permissions, time tracking and an auditable history, built with Vue and Quasar, an Express API on Cloudflare Workers and Supabase.",
-      "es": "El panel del reloj de accesos funcionó, así que creció hasta ser el portal de la empresa: fichas de personas, onboarding, permisos, control horario e historial auditable, con Vue y Quasar, una API Express en Cloudflare Workers y Supabase."
+      "en": "A company portal that grew out of an access-clock dashboard: people records, onboarding, permissions and hours in one place, with every change logged.",
+      "es": "Portal de empresa que nació del panel de un reloj de accesos: fichas, onboarding, permisos y horas en un solo lugar, con cada cambio registrado."
     },
     "image": "/images/gallery/personnel-portal/home.webp",
     "date": "2026-12-01",
@@ -341,8 +341,8 @@
     "slug": "anviz-cloud-sync",
     "title": "Anviz Cloud Sync",
     "description": {
-      "en": "Took a LAN-only access-control clock to the cloud at zero monthly cost: a from-scratch implementation of its binary protocol, a Python sync agent, Supabase and a Vue dashboard with an auditable edit history.",
-      "es": "Llevé a la nube un reloj de control de accesos que solo hablaba por red local, con costo mensual cero: protocolo binario implementado desde cero, un agente de sincronización en Python, Supabase y un panel en Vue con historial de cambios auditable."
+      "en": "Took a LAN-only access-control clock to the cloud at zero monthly cost, with a from-scratch protocol client and an auditable edit history.",
+      "es": "Llevé a la nube un reloj de accesos que solo hablaba por red local, a costo mensual cero: protocolo implementado desde cero e historial auditable."
     },
     "image": "/images/gallery/anviz-cloud-sync/records-history.webp",
     "date": "2026-11-01",
@@ -359,7 +359,7 @@
       }
     ],
     "links": [],
-    "featured": true,
+    "featured": false,
     "card": {
       "tag": {
         "en": "Hardware integration · Access control",
@@ -423,7 +423,7 @@
       },
       "description": {
         "en": "Defined the scope and functional spec, then led AI-assisted delivery of a multi-tenant nursing-home platform for resident records, insurer billing, and nursing logs.",
-        "es": "Definí el alcance y la especificación funcional, y después lideré el delivery asistido por IA de una plataforma multi-tenant para geriátricos: legajos de residentes, facturación a obras sociales y registros de enfermería."
+        "es": "Definí el alcance y lideré el delivery asistido por IA de una plataforma multi-tenant para geriátricos: legajos, facturación y enfermería."
       },
       "panel": {
         "gradientClass": "work-card__panel--muba",
@@ -453,12 +453,12 @@
   {
     "slug": "interlaced-onboarding-automation",
     "title": {
-      "en": "Client onboarding automation",
-      "es": "Automatización del onboarding de clientes"
+      "en": "User onboarding automation",
+      "es": "Automatización del alta de usuarios"
     },
     "description": {
-      "en": "Automated client onboarding from support-ticket intake through Google Workspace provisioning, notifications, retries, and human escalation — saving an estimated 30 minutes per onboarding.",
-      "es": "Automaticé el onboarding de clientes, desde el ticket de soporte hasta la creación de cuentas en Google Workspace, las notificaciones, los reintentos y la escalada a una persona: unos 30 minutos ahorrados por onboarding."
+      "en": "Automated user onboarding from support-ticket intake through Google Workspace provisioning, notifications, retries, and human escalation — saving an estimated 30 minutes per new user.",
+      "es": "Automaticé el alta de usuarios, desde el ticket de soporte hasta la creación de cuentas en Google Workspace, las notificaciones, los reintentos y la escalada a una persona: unos 30 minutos ahorrados por usuario nuevo."
     },
     "date": "2025-04-01",
     "category": "operations",
@@ -478,7 +478,7 @@
       },
       "description": {
         "en": "Automated user provisioning from support-ticket intake through Google Workspace setup, client and support notifications, automatic retries, and human escalation.",
-        "es": "Automaticé la creación de usuarios, desde el ticket de soporte hasta la configuración en Google Workspace, las notificaciones al cliente y a soporte, los reintentos automáticos y la escalada a una persona."
+        "es": "Automaticé la creación de usuarios desde el ticket de soporte: cuenta en Google Workspace, avisos, reintentos automáticos y escalada a una persona."
       },
       "image": "/images/work/onboarding-automation.svg",
       "imageAlt": {
@@ -492,8 +492,8 @@
         },
         "items": [
           {
-            "en": "~{onboardingMinutesSaved} min saved per onboarding",
-            "es": "~{onboardingMinutesSaved} min ahorrados por onboarding"
+            "en": "~{onboardingMinutesSaved} min saved per new user",
+            "es": "~{onboardingMinutesSaved} min ahorrados por usuario nuevo"
           },
           {
             "en": "Automatic retries",

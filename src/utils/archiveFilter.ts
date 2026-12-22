@@ -1,6 +1,7 @@
 // Browser script for the filter tabs of an archive page (the blog's
-// categories, the projects' areas). The tabs are real links (?category=tech),
-// so they work without JavaScript; this filters in place instead of reloading.
+// categories, the projects' areas). The tabs are real links (?category=tech)
+// that this filters in place instead of reloading. Without JavaScript a tab
+// opens the full list, unfiltered.
 //
 // Markup:
 //   <nav data-filter-param="category">            the URL parameter
@@ -44,6 +45,8 @@ export function initArchiveFilter() {
 
   tabs.forEach((tab) => {
     tab.addEventListener('click', (e) => {
+      // Modified clicks keep the link's own behaviour (e.g. open in a new tab).
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
       e.preventDefault();
       apply(tab.dataset.filter!);
     });

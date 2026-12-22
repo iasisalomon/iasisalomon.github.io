@@ -20,19 +20,19 @@ const additionalTestimonials = testimonials.filter((q) => !q.featured);
 <div id="testimonials" class="testimonials">
   <h3 class="visually-hidden">{t('testimonials.title')}</h3>
 
-    <div class="quotes" role="list">
+    <ul class="quotes">
       {featuredTestimonials.map((q) => (
-        <TestimonialCard testimonial={q} />
+        <li><TestimonialCard testimonial={q} /></li>
       ))}
-    </div>
+    </ul>
     {additionalTestimonials.length > 0 && (
       <details class="quotes-more">
         <summary>{t('testimonials.more', { count: additionalTestimonials.length })}</summary>
-        <div class="quotes quotes--more" role="list">
+        <ul class="quotes quotes--more">
           {additionalTestimonials.map((q) => (
-            <TestimonialCard testimonial={q} />
+            <li><TestimonialCard testimonial={q} /></li>
           ))}
-        </div>
+        </ul>
       </details>
     )}
 </div>
@@ -44,7 +44,15 @@ const additionalTestimonials = testimonials.filter((q) => !q.featured);
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
     max-width: var(--content-width);
+    margin-block: 0;
     margin-inline: auto;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* Lets each card fill its cell, so a row's cards match in height. */
+  .quotes > li {
+    display: grid;
   }
 
   .quotes-more {
@@ -84,7 +92,7 @@ const additionalTestimonials = testimonials.filter((q) => !q.featured);
       display: none;
     }
 
-    .quotes:not(.quotes--more) > :global(.quote) {
+    .quotes:not(.quotes--more) > li {
       flex: 0 0 85%;
       scroll-snap-align: center;
     }

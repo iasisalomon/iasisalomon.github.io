@@ -16,6 +16,8 @@
        follow the page theme — bright enough to read on near-black in
        both light and dark mode. */
     --color-accent-on-dark: #4d9aff;
+    /* Text on an accent background. */
+    --color-on-accent: #fff;
 
     /* Surfaces & text (light theme, default) */
     --color-bg: #ffffff;
@@ -24,7 +26,7 @@
     --color-footer-bg: #1a1d20;
     --color-text: #212529;
     --color-text-secondary: #555555;
-    --color-text-muted: #6c757d;
+    --color-text-muted: #667079;
     --color-heading: #212529;
     --color-border: rgba(0, 0, 0, 0.08);
     --color-border-strong: rgba(0, 0, 0, 0.15);
@@ -59,7 +61,7 @@
 
     /* Area gradients (keyed by project category, see src/data/areas.ts) */
     --gradient-operations: linear-gradient(160deg, #0d0d0d 0%, #2c2c2c 100%);
-    --gradient-engineering: linear-gradient(120deg, #004d40 0%, #00897b 100%);
+    --gradient-engineering: linear-gradient(120deg, #004d40 0%, #00796b 100%);
     --gradient-events: linear-gradient(45deg, #8b0000 0%, #dc3545 100%);
 }
 
@@ -71,6 +73,7 @@
 
     --color-accent: #4d9aff;
     --color-accent-rgb: 77, 154, 255;
+    --color-on-accent: #0e1116;
 
     --color-bg: #0e1116;
     --color-surface: #151a21;
@@ -105,7 +108,7 @@
    need re-pointing at the token layer when the dark palette is active.
    (Sections that are dark by design — hero, contact, footer — use
    .bg-dark/.text-white and are untouched in both themes.) */
-[data-theme="dark"] .text-muted {
+.text-muted {
     color: var(--color-text-muted) !important;
 }
 
@@ -530,7 +533,7 @@ html:has(.home-screens) {
 .filter-tab[aria-current='page'] {
     background-color: var(--color-accent);
     border-color: var(--color-accent);
-    color: #fff;
+    color: var(--color-on-accent);
 }
 
 @media (max-width: 768px) {

@@ -34,10 +34,13 @@ const back = {
   label: t('caseStudy.backToProjects'),
 };
 
+// Events and the like list skills, not a tech stack.
+const isTechnical = project.category === 'software-engineering' || project.category === 'operations';
+
 const facts: LongformFact[] = [
 	...(entry.data.role ? [{ label: t('caseStudy.role'), value: entry.data.role }] : []),
 	{ label: t('caseStudy.when'), value: entry.data.timeframe ?? dateLabel },
-	...(project.skills.length > 0 ? [{ label: t('caseStudy.stack'), value: project.skills.join(' · ') }] : []),
+	...(project.skills.length > 0 ? [{ label: t(isTechnical ? 'caseStudy.stack' : 'caseStudy.skills'), value: project.skills.join(' · ') }] : []),
 ];
 
 const pagerLink = (label: string, cs?: CaseStudy) =>

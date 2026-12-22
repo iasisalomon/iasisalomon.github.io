@@ -264,6 +264,7 @@ const offers = [
 <script>
   const btn = document.getElementById('copyEmailBtn');
   const note = document.getElementById('copyConfirmation');
+  let clearNote: ReturnType<typeof setTimeout> | undefined;
   btn?.addEventListener('click', async () => {
     // Messages come from data attributes, in the page's language.
     let message = btn.dataset.copied ?? '';
@@ -276,6 +277,7 @@ const offers = [
     }
     if (!note) return;
     note.textContent = message;
-    setTimeout(() => (note.textContent = ''), 4000);
+    clearTimeout(clearNote);
+    clearNote = setTimeout(() => (note.textContent = ''), 4000);
   });
 </script>

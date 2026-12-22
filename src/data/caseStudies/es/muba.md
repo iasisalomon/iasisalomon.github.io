@@ -38,5 +38,5 @@ La API corre en Node.js con Express 5, Prisma y PostgreSQL, con validación en Z
 ## Resultado
 
 - Más de **1.600 tests automatizados de la API**, todos en verde.
-- **Más de 600 commits** en los dos repositorios en unos ocho meses.
+- **Más de 600 commits** en los dos repositorios.
 - Una [demo en vivo](https://demo.muba.lat) con datos de ejemplo.

@@ -1,12 +1,12 @@
 ---
 role: "Automation Engineer (contrato)"
 timeframe: "Abr–dic 2025"
-outcome: "Automaticé el onboarding de clientes, desde el ticket de soporte hasta la creación de cuentas en Google Workspace, las notificaciones, los reintentos y la escalada a una persona: unos 30 minutos ahorrados por onboarding."
+outcome: "Automaticé el alta de usuarios, desde el ticket de soporte hasta la creación de cuentas en Google Workspace, las notificaciones, los reintentos y la escalada a una persona: unos 30 minutos ahorrados por usuario nuevo."
 ---
 
 ## El desafío
 
-Cada cliente nuevo requería configuración y seguimiento manuales repetidos. Cada onboarding llevaba unos 30 minutos de trabajo manual, y los fallos necesitaban un camino claro hasta una persona.
+Cada usuario nuevo requería configuración y seguimiento manuales repetidos. Cada alta llevaba unos 30 minutos de trabajo manual, y los fallos necesitaban un camino claro hasta una persona.
 
 ## Mi rol
 
@@ -20,4 +20,4 @@ Diseñé, entregué y mantuve flujos operativos de punta a punta. En este trabaj
 
 ## Resultado
 
-El flujo automatizado ahorra unos **30 minutos por onboarding** y mantiene las excepciones visibles y recuperables para el equipo de soporte.
+El flujo automatizado ahorra unos **30 minutos por usuario nuevo** y mantiene las excepciones visibles y recuperables para el equipo de soporte.

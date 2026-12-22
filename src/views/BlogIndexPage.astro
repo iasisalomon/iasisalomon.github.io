@@ -23,8 +23,8 @@ const posts = await getPostList(lang);
 
 const labels = categoryLabels(lang);
 
-// Filter tabs: real links (/blog/?category=…) so they work without
-// JavaScript; the script below filters in place instead of reloading.
+// Filter tabs: real links (/blog/?category=…) that the script below filters
+// in place. Without JavaScript they open the full list, unfiltered.
 const blog = localePath(lang, '/blog/');
 const filters = [
 	{ id: 'all', label: t('nav.all'), href: blog },

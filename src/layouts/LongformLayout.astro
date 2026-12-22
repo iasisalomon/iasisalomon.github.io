@@ -92,81 +92,83 @@ const t = useTranslations(lang);
 >
   <Navbar variant={navVariant} lang={lang} alternates={alternates} />
 
-  <article class="longform" id="main-content">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-8 mx-auto">
-          <header class="longform-header">
-            <a href={back.href} class="longform-back">← {back.label}</a>
+  <main id="main-content">
+    <article class="longform">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <header class="longform-header">
+              <a href={back.href} class="longform-back">← {back.label}</a>
 
-            {badges.length > 0 && (
-              <div class="longform-badges">
-                {badges.map((badge) => {
-                  const Tag = badge.href ? 'a' : 'span';
-                  return (
-                    <Tag href={badge.href} class:list={['longform-badge', badge.class]}>
-                      {badge.icon && <Icon name={badge.icon} class="me-1" aria-hidden="true" />}
-                      {badge.text}
-                    </Tag>
-                  );
-                })}
-              </div>
-            )}
+              {badges.length > 0 && (
+                <div class="longform-badges">
+                  {badges.map((badge) => {
+                    const Tag = badge.href ? 'a' : 'span';
+                    return (
+                      <Tag href={badge.href} class:list={['longform-badge', badge.class]}>
+                        {badge.icon && <Icon name={badge.icon} class="me-1" aria-hidden="true" />}
+                        {badge.text}
+                      </Tag>
+                    );
+                  })}
+                </div>
+              )}
 
-            <h1 class="longform-title">{title}</h1>
-            {award && (
-              <p class="award-note award-note--lg">
-                <Icon name="fa6-solid:trophy" aria-hidden="true" />
-                <span>{award}</span>
-              </p>
-            )}
-            {lead && <p class="longform-lead">{lead}</p>}
+              <h1 class="longform-title">{title}</h1>
+              {award && (
+                <p class="award-note award-note--lg">
+                  <Icon name="fa6-solid:trophy" aria-hidden="true" />
+                  <span>{award}</span>
+                </p>
+              )}
+              {lead && <p class="longform-lead">{lead}</p>}
 
-            {facts.length > 0 && (
-              <dl class="longform-facts">
-                {facts.map((fact) => (
-                  <div>
-                    <dt>{fact.label}</dt>
-                    <dd>{fact.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            )}
-          </header>
+              {facts.length > 0 && (
+                <dl class="longform-facts">
+                  {facts.map((fact) => (
+                    <div>
+                      <dt>{fact.label}</dt>
+                      <dd>{fact.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
+            </header>
 
-          {image && <img src={image} alt={imageAlt ?? title} class="longform-image" />}
+            {image && <img src={image} alt={imageAlt ?? title} class="longform-image" />}
 
-          <div class="prose">
-            <slot />
+            <div class="prose">
+              <slot />
+            </div>
+
+            <slot name="after" />
+
+            <AuthorCard lang={lang} />
+
+            <footer class="longform-footer">
+              {(prev || next) && (
+                <nav class="longform-pager" aria-label={t('longform.moreToRead')}>
+                  {prev ? (
+                    <a href={prev.href} class="longform-pager__link">
+                      <span class="longform-pager__label">← {prev.label}</span>
+                      <span class="longform-pager__title">{prev.title}</span>
+                    </a>
+                  ) : <span />}
+                  {next && (
+                    <a href={next.href} class="longform-pager__link longform-pager__link--next">
+                      <span class="longform-pager__label">{next.label} →</span>
+                      <span class="longform-pager__title">{next.title}</span>
+                    </a>
+                  )}
+                </nav>
+              )}
+              <a href={back.href} class="longform-back-button">← {back.label}</a>
+            </footer>
           </div>
-
-          <slot name="after" />
-
-          <AuthorCard lang={lang} />
-
-          <footer class="longform-footer">
-            {(prev || next) && (
-              <nav class="longform-pager" aria-label={t('longform.moreToRead')}>
-                {prev ? (
-                  <a href={prev.href} class="longform-pager__link">
-                    <span class="longform-pager__label">← {prev.label}</span>
-                    <span class="longform-pager__title">{prev.title}</span>
-                  </a>
-                ) : <span />}
-                {next && (
-                  <a href={next.href} class="longform-pager__link longform-pager__link--next">
-                    <span class="longform-pager__label">{next.label} →</span>
-                    <span class="longform-pager__title">{next.title}</span>
-                  </a>
-                )}
-              </nav>
-            )}
-            <a href={back.href} class="longform-back-button">← {back.label}</a>
-          </footer>
         </div>
       </div>
-    </div>
-  </article>
+    </article>
+  </main>
 
   <CustomFooter lang={lang} />
 </MainLayout>

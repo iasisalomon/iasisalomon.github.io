@@ -83,4 +83,4 @@ El front (Vue 3 y Quasar) y la API (Express) son dos Cloudflare Workers. Para el
 | Pruebas | Vitest, con Postgres en memoria (PGlite) |
 | Desarrollo | Asistido con Claude Code |
 
-Los módulos de personas y reloj están hechos, con alrededor de 400 tests entre la API y el front. Los de entrenamientos y SOWs están planificados y todavía no construidos.
+Los módulos de personas y reloj están hechos, con alrededor de 400 tests entre la API y el front. Los módulos de capacitación y de órdenes de trabajo están planificados, pero todavía no construidos.

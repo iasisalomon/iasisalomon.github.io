@@ -40,8 +40,8 @@
         "es": "Diseñé, entregué y mantuve flujos operativos de punta a punta con Rewst, n8n, Retool y Make."
       },
       {
-        "en": "Automated client onboarding end to end, eliminating an estimated {onboardingMinutesSaved} minutes of manual work per onboarding: each support ticket provisions the user in Google Workspace, notifies support and the client, and retries failures automatically before escalating to a person.",
-        "es": "Automaticé de punta a punta el onboarding de clientes y eliminé unos {onboardingMinutesSaved} minutos de trabajo manual por onboarding: cada ticket de soporte crea el usuario en Google Workspace, avisa a soporte y al cliente, y reintenta los fallos automáticamente antes de escalarlos a una persona."
+        "en": "Automated user onboarding end to end, eliminating an estimated {onboardingMinutesSaved} minutes of manual work per new user: each support ticket provisions the user in Google Workspace, notifies support and the client, and retries failures automatically before escalating to a person.",
+        "es": "Automaticé de punta a punta el alta de usuarios y eliminé unos {onboardingMinutesSaved} minutos de trabajo manual por usuario nuevo: cada ticket de soporte crea el usuario en Google Workspace, avisa a soporte y al cliente, y reintenta los fallos automáticamente antes de escalarlos a una persona."
       }
     ],
     "featured": true

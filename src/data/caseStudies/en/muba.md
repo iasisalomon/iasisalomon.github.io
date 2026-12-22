@@ -38,5 +38,5 @@ The API runs on Node.js with Express 5, Prisma and PostgreSQL, with Zod validati
 ## Outcome
 
 - More than **1,600 automated API tests**, all passing.
-- **600+ commits** across the two repositories in about eight months.
+- **600+ commits** across the two repositories.
 - A [live demo](https://demo.muba.lat) running on sample data.

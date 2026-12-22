@@ -76,7 +76,7 @@ The site is in English at `/` and Spanish at `/es/` (Astro's `i18n` routing in `
 
 Markdown files in `src/data/blog/<lang>/`, validated by the `blog` collection schema. Required frontmatter: `title`, `description`, `pubDate`. Optional: `updatedDate`, `heroImage`, `heroImageAlt`, `category` (`tech` | `business` | `other`), and `award`. The folder sets the language.
 
-Blog categories are defined in `src/consts.ts` (`BLOG_CATEGORIES`) and must stay in sync with the `category` enum in `src/content.config.ts`.
+Blog categories are defined in `src/consts.ts` (`BLOG_CATEGORIES`) and the `category` enum in `src/content.config.ts` is built from that list.
 
 ### Case studies
 
@@ -116,7 +116,7 @@ Contact links (email, LinkedIn, GitHub, Calendly) live in `LINKS`, and the homep
 
 ## Key patterns
 
-- **Context-aware Navbar** — switches between homepage section links and blog category links at render time; scroll-based active state is tracked client-side.
+- **Context-aware Navbar** — the same section links everywhere; on the blog, the projects archive and case studies, the current section's link points to its archive. On the homepage the active section is tracked on scroll, client-side.
 - **MainLayout** — root HTML shell for all pages: SEO tags, the pre-paint theme script, Bootstrap's stylesheet and the global stylesheet.
 - **SEO** — dedicated `SEO.astro` component, sitemap via `@astrojs/sitemap`, RSS via `@astrojs/rss`, and `public/robots.txt`.
 
@@ -145,7 +145,7 @@ import { Icon } from 'astro-icon/components';
 ```
 
 - Names are `set:icon`, e.g. `fa6-brands:github`. Browse names at [icones.js.org](https://icones.js.org).
-- Data files use the same format: the `icon` field in `src/data/projects.json` is validated by `portfolio.ts` and fails the build on anything else.
+- Data files use the same format: the `icon` field in `src/data/projects.json` is validated by `src/content.config.ts` and fails the build on anything else.
 - Decorative icons get `aria-hidden="true"`. An icon-only button needs an `aria-label`.
 - To style icons, target `svg` (e.g. `.read-cta svg`), not `i`.
 
@@ -158,7 +158,7 @@ import { Icon } from 'astro-icon/components';
 
 ### Old URLs and 404
 
-`src/pages/404.astro` is a normal site page (navbar, footer, links to home, case studies and blog) marked `noindex`. When a URL changes or a page is removed, add a 301 to `public/_redirects` so existing links and search results keep working.
+`src/pages/404.astro` is a normal site page (navbar, footer, links to home, projects and blog) marked `noindex`. When a URL changes or a page is removed, add a 301 to `public/_redirects` so existing links and search results keep working.
 
 ### Response headers
 

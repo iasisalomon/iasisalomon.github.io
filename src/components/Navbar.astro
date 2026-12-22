@@ -250,7 +250,7 @@ const switchHref = alternates[other] ?? localePath(other, archive ?? '/');
   }
 
   .switch__label {
-    color: rgba(255, 255, 255, 0.45);
+    color: rgba(255, 255, 255, 0.55);
     transition: color 0.2s ease;
   }
 
@@ -342,6 +342,10 @@ const switchHref = alternates[other] ?? localePath(other, archive ?? '/');
       box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
       margin-top: 0.5rem;
       padding: 0.5rem 1rem 0.75rem;
+      max-height: calc(100vh - var(--navbar-height));
+      max-height: calc(100dvh - var(--navbar-height));
+      overflow-y: auto;
+      overscroll-behavior: contain;
     }
 
     .navbar-nav {
