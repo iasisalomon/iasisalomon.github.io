@@ -2,6 +2,7 @@
 role: "Automation Engineer (contrato)"
 timeframe: "Abr–dic 2025"
 outcome: "Automaticé el alta de usuarios, desde el ticket de soporte hasta la creación de cuentas en Google Workspace, las notificaciones, los reintentos y la escalada a una persona: unos 30 minutos ahorrados por usuario nuevo."
+metaDescription: "Alta de usuarios automatizada, del ticket de soporte a la cuenta de Google Workspace, con reintentos y escalada: unos 30 minutos menos por usuario."
 ---
 
 ## El desafío

@@ -58,7 +58,7 @@ const thumbOf = (src: string) => {
 
 <LongformLayout
 	title={project.title}
-	description={entry.data.outcome ?? project.description}
+	description={entry.data.metaDescription ?? entry.data.outcome ?? project.description}
 	lead={entry.data.outcome}
 	image={entry.data.heroImage ?? project.image}
 	imageAlt={entry.data.heroImageAlt}

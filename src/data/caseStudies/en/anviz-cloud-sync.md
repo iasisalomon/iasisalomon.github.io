@@ -2,6 +2,7 @@
 role: "Developer (end to end)"
 timeframe: "2026"
 outcome: "An access-control clock that only spoke over the local network now syncs to the cloud at zero monthly cost. Records can be checked from anywhere, hours are worked out per person, and every correction is kept in an auditable history."
+metaDescription: "How a LAN-only Anviz access clock was synced to the cloud at zero monthly cost, with hours per person and an auditable history of every correction."
 heroImageAlt: "Dashboard records table with the edit history of one record open below its row"
 gallery:
   - src: "/images/gallery/anviz-cloud-sync/records-history.webp"

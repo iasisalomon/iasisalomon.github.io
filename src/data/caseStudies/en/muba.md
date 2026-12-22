@@ -2,6 +2,7 @@
 role: "Delivery lead, building with partners"
 timeframe: "Feb 2026 – present"
 outcome: "Scoped, architected and reviewed the AI-assisted delivery of a multi-tenant platform for nursing homes, covering resident records, billing and nursing logs, backed by more than 1,600 automated API tests."
+metaDescription: "Leading AI-assisted delivery of a multi-tenant platform for nursing homes: scope, architecture, reviews and more than 1,600 automated API tests."
 ---
 
 ## The challenge

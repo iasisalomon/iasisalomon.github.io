@@ -2,6 +2,7 @@
 role: "Desarrollador (de punta a punta)"
 timeframe: "2026"
 outcome: "El panel de un reloj de accesos creció hasta ser un portal con la persona como centro: ficha, onboarding, permisos y horas en un solo lugar, con cada cambio registrado y sin sumar un servidor propio."
+metaDescription: "Un portal de empresa centrado en la persona: ficha, onboarding, permisos y horas, con Vue, Cloudflare Workers y Supabase, y cada cambio registrado."
 heroImageAlt: "Inicio del portal con horas trabajadas, turnos, pendientes y un gráfico de horas por día"
 gallery:
   - src: "/images/gallery/personnel-portal/home.webp"

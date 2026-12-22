@@ -2,6 +2,7 @@
 role: "Automation Engineer (contract)"
 timeframe: "Apr–Dec 2025"
 outcome: "Automated user onboarding from support-ticket intake through Google Workspace provisioning, notifications, retries, and human escalation — saving an estimated 30 minutes per new user."
+metaDescription: "User onboarding automated from support ticket to Google Workspace account, with retries and human escalation: about 30 minutes saved per new user."
 ---
 
 ## The challenge

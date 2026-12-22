@@ -2,6 +2,7 @@
 role: "Desarrollador (proyecto personal)"
 timeframe: "2021–2022, revisado en 2026"
 outcome: "Una herramienta web que convierte la lectura de una placa de laboratorio en una curva de calibración ajustada. Tiene dos versiones publicadas: la app original en Vue y una reescritura en Nuxt con Vuex."
+metaDescription: "Herramienta web que convierte la lectura de una placa de laboratorio en una curva de calibración ajustada. Dos versiones: Vue y Nuxt con Vuex."
 ---
 
 ## El problema

@@ -2,6 +2,7 @@
 role: "Host y líder de producción"
 timeframe: "2022"
 outcome: "La primera conferencia global presencial de Sky Mavis: un evento agotado de más de 1.000 asistentes en Barcelona, con US$1M en premios de esports, que llegó al sudeste asiático con una watch party oficial en Manila."
+metaDescription: "Conducción y producción de AxieCon Barcelona, la primera conferencia global de Sky Mavis: entradas agotadas, más de 1.000 asistentes y US$1M en premios."
 heroImageAlt: "Sebastián Pozzo festejando su triunfo en el escenario principal de AxieCon"
 gallery:
   - src: "/images/gallery/axiecon/main-stage-wide.webp"
@@ -70,7 +71,7 @@ La competencia se jugó por una bolsa total de **US$1.000.000, pagada íntegrame
 |---|---|---|---|---|
 | Axie: Classic World Championship | US$500.000 | 64.000 inscriptos en las clasificatorias online; 16 finalistas viajaron al evento | Sebastián "Superchería" Pozzo (METAT8 Esports) | Despedida competitiva oficial de la V2 "Classic" después de 21 temporadas |
 | Axie: Origin BYOD Tournament | US$400.000 | 200 jugadores presenciales, con sus propios dispositivos | Theeban "1437" Siva (METAT8 Esports); 3.º: Yield Guild Games (YGG) Elite | Lanzó la escena competitiva de la V3 "Origins" en un formato presencial abierto |
-| Axie: Origin Stadium Series | US$100.000 | Hasta 1.024 jugadores presenciales por día | — | Formato suizo diario en el que los invictos enfrentaban a la dirección de Sky Mavis |
+| Axie: Origin Stadium Series | US$100.000 | Hasta 1.024 jugadores presenciales por día | Sin dato | Formato suizo diario en el que los invictos enfrentaban a la dirección de Sky Mavis |
 
 **Classic World Championship**: el capítulo final de 21 temporadas del juego V2. Las clasificatorias online se jugaron del 28 de julio al 21 de agosto de 2022 en las divisiones Este y Oeste, con 64.000 jugadores; la mitad de la bolsa (US$250.000) se pagó durante las clasificatorias, y los 16 mejores ganaron un viaje pago a Barcelona para las finales presenciales. El título fue para Sebastián "Superchería" Pozzo, de METAT8 Esports, un ex jugador competitivo de *Magic: The Gathering* que volvió de un breve retiro para ganarlo.
 

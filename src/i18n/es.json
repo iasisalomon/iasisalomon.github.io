@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Iasi Salomon | Technical Delivery Manager",
-    "description": "Technical Delivery Manager con más de 5 años en equipos de tecnología remotos y multidisciplinarios. Operaciones de delivery, automatización e IA. Rosario, Argentina; husos horarios de EE. UU.",
+    "description": "Technical Delivery Manager con más de 5 años en equipos remotos de tecnología. Delivery, automatización e IA. Rosario, Argentina; horario de EE. UU.",
     "personDescription": "Technical Delivery Manager con más de 5 años en equipos de tecnología remotos y multidisciplinarios. Operaciones de delivery, automatización e IA.",
     "ogImageAlt": "Iasi Salomon, Technical Delivery Manager",
     "feedTitle": "Iasi Salomon | Blog"
@@ -40,7 +40,7 @@
     "approach": "Mapeo cómo se mueve el trabajo de verdad, le doy un responsable a cada paso y automatizo lo que se repite. Mi base en ingeniería y QA me permite dimensionar el trabajo y negociar prioridades con desarrolladores; la IA se encarga de clasificar, redactar y resumir para que el equipo se enfoque en los problemas difíciles.",
     "proofLabel": "Lo que vas a encontrar acá",
     "proofWork": "Casos de estudio con resultados: un portal de empresa que nació de un reloj de accesos, una plataforma con IA para geriátricos y una automatización que ahorra ~{minutes} minutos por usuario nuevo.",
-    "proofEngineering": "Ingeniería práctica: deploys privados, y desafíos técnicos y proyectos de práctica con código que podés abrir.",
+    "proofEngineering": "Ingeniería práctica: deploys privados, y también desafíos técnicos y proyectos de práctica con código que podés abrir.",
     "proofReferences": "Recomendaciones de directores, un CEO y compañeros de los equipos donde trabajé."
   },
   "experience": {

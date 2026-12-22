@@ -2,6 +2,7 @@
 role: "Host & Production Lead"
 timeframe: "2022"
 outcome: "Delivered Sky Mavis' first in-person global conference — a sold-out, 1,000+ attendee event in Barcelona with a $1M esports prize pool, extended to Southeast Asia through an official watch party in Manila."
+metaDescription: "Hosting and producing AxieCon Barcelona, Sky Mavis' first global conference: sold out, 1,000+ attendees and a $1M esports prize pool."
 heroImageAlt: "Sebastián Pozzo celebrating his win on the AxieCon main stage"
 gallery:
   - src: "/images/gallery/axiecon/main-stage-wide.webp"
@@ -70,7 +71,7 @@ The competitive track ran on an aggregate **$1,000,000 prize pool, paid entirely
 |---|---|---|---|---|
 | Axie: Classic World Championship | $500,000 | 64,000 registered in online qualifiers; 16 finalists flown in | Sebastián "Superchería" Pozzo (METAT8 Esports) | Official competitive send-off for V2 "Classic" after 21 seasons |
 | Axie: Origin BYOD Tournament | $400,000 | 200 in-person players, own devices | Theeban "1437" Siva (METAT8 Esports); 3rd: Yield Guild Games (YGG) Elite | Launched the V3 "Origins" competitive scene in an open in-person format |
-| Axie: Origin Stadium Series | $100,000 | Up to 1,024 in-person players/day | — | Daily Swiss format where unbeaten players faced Sky Mavis leadership |
+| Axie: Origin Stadium Series | $100,000 | Up to 1,024 in-person players/day | Not recorded | Daily Swiss format where unbeaten players faced Sky Mavis leadership |
 
 **Classic World Championship** — the closing chapter for 21 seasons of the V2 game. Online qualifiers ran July 28–August 21, 2022 across East and West divisions, drawing 64,000 players; half the pool ($250,000) was paid out directly during qualifying, while the top 16 won a fully-sponsored trip to Barcelona for the in-person finals. The title went to Sebastián "Superchería" Pozzo of METAT8 Esports — a former competitive *Magic: The Gathering* player who came out of a brief competitive retirement to win it.
 

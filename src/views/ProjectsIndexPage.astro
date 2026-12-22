@@ -54,7 +54,7 @@ const filters = [
       <div class="row g-4">
         {projects.map((project) => (
           <div class="col-md-6 col-lg-4" data-filter-value={project.category}>
-            <ProjectCard {...projectCard(project, lang, { media: true })} />
+            <ProjectCard {...projectCard(project, lang, { media: true })} heading="h2" />
           </div>
         ))}
       </div>

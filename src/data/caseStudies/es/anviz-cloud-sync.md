@@ -2,6 +2,7 @@
 role: "Desarrollador (de punta a punta)"
 timeframe: "2026"
 outcome: "Un reloj de control de accesos que solo hablaba por red local ahora sincroniza con la nube a costo mensual cero, con registros consultables desde cualquier lugar, horas calculadas por persona y cada corrección guardada en un historial auditable."
+metaDescription: "Cómo un reloj de accesos Anviz pasó de la red local a la nube a costo mensual cero, con horas por persona y un historial auditable de cada corrección."
 heroImageAlt: "Tabla de registros del panel con el historial de un registro editado abierto debajo de su fila"
 gallery:
   - src: "/images/gallery/anviz-cloud-sync/records-history.webp"

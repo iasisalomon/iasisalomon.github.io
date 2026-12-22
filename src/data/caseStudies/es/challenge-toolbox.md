@@ -2,6 +2,7 @@
 role: "Ingeniero full-stack"
 timeframe: "2022"
 outcome: "Una aplicación full-stack en contenedores que toma datos CSV de una API externa, los procesa en el servidor y los presenta en una interfaz en React, construida de punta a punta."
+metaDescription: "Aplicación full-stack en contenedores que descarga archivos CSV de una API externa, los limpia en el servidor y los muestra en una interfaz en React."
 ---
 
 ## El desafío
@@ -16,7 +17,7 @@ Es una consigna más completa de lo que parece: abarca la ingesta de datos, una 
 
 ## Cómo lo encaré
 
-- **Backend (Node.js)**: descarga cada CSV de la API externa, descarta las líneas mal formadas y las descargas fallidas, y entrega los datos limpios en JSON, con un filtro opcional por nombre de archivo. Testeado con Mocha y Chai.
+- **Backend (Node.js)**: descargué cada CSV de la API externa, descarté las líneas mal formadas y las descargas fallidas, y entregué los datos limpios en JSON, con un filtro opcional por nombre de archivo. Testeado con Mocha y Chai.
 - **Frontend (React + Redux)**: modelé los datos procesados en un store de estado predecible, para que la interfaz se mantuviera sincronizada a medida que llegaban los datos.
 - **DevOps (Docker)**: la API y el frontend tienen cada uno su configuración de Docker, así que cualquiera de los dos arranca con un solo comando.
 

@@ -56,6 +56,8 @@ const caseStudies = defineCollection({
 		role: z.string().optional(),
 		timeframe: z.string().optional(),
 		outcome: z.string().optional(),
+		// For search engines; without it the description is the outcome.
+		metaDescription: z.string().max(160).optional(),
 		heroImage: z.string().optional(),
 		// Describes the hero photo (heroImage, or the catalog image).
 		heroImageAlt: z.string().optional(),

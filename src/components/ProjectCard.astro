@@ -7,9 +7,10 @@ import type { ProjectCardProps } from '../utils/projects';
 // utils/projects.ts). A bordered card, no shadow: an optional visual header,
 // tag and status, title, text, one line of stack or facts, and its links.
 // With a case study the whole card opens it.
-type Props = ProjectCardProps;
+/** `heading` is the title's level: h2 where no section heading sits above. */
+type Props = ProjectCardProps & { heading?: 'h2' | 'h3' };
 
-const { title, description, href, tag, status, meta, ctaLabel, links = [], media } = Astro.props;
+const { heading: Heading = 'h3', title, description, href, tag, status, meta, ctaLabel, links = [], media } = Astro.props;
 ---
 
 <article class:list={['project-card position-relative h-100 rounded-4 overflow-hidden d-flex flex-column', { 'project-card--compact': !media }]}>
@@ -30,10 +31,10 @@ const { title, description, href, tag, status, meta, ctaLabel, links = [], media
         title and the status share the row. */}
     <div class:list={['project-card__head', { 'project-card__head--tagged': tag }]}>
       {tag && <p class="project-card__tag">{tag}</p>}
-      <h3 class="project-card__title">
+      <Heading class="project-card__title">
         {/* The stretched link makes the whole card clickable while only the title is announced. */}
         {href ? <a href={href} class="stretched-link">{title}</a> : title}
-      </h3>
+      </Heading>
       {status && <span class="project-card__status">{status}</span>}
     </div>
     <p class="project-card__text">{description}</p>

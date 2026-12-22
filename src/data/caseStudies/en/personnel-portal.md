@@ -2,6 +2,7 @@
 role: "Developer (end to end)"
 timeframe: "2026"
 outcome: "An access-clock dashboard grew into a portal built around the person: records, onboarding, permissions and hours in one place, with every change logged and no server of its own to run."
+metaDescription: "A company portal built around the person: records, onboarding, permissions and hours, on Vue, Cloudflare Workers and Supabase, with every change logged."
 heroImageAlt: "Portal home with hours worked, shifts, items to resolve and a chart of hours per day"
 gallery:
   - src: "/images/gallery/personnel-portal/home.webp"

@@ -80,7 +80,7 @@ Blog categories are defined in `src/consts.ts` (`BLOG_CATEGORIES`) and the `cate
 
 ### Case studies
 
-Markdown files in `src/data/caseStudies/<lang>/`. Each file's name must match a project slug in `src/data/projects.json` — the catalog entry supplies shared metadata (date, skills, links), while the Markdown body holds the narrative. Optional frontmatter: `role`, `timeframe`, `outcome`, `heroImage`, `gallery`.
+Markdown files in `src/data/caseStudies/<lang>/`. Each file's name must match a project slug in `src/data/projects.json` — the catalog entry supplies shared metadata (date, skills, links), while the Markdown body holds the narrative. Optional frontmatter: `role`, `timeframe`, `outcome`, `metaDescription` (up to 160 characters, for search engines), `heroImage`, `gallery`.
 
 ### Data files (JSON)
 

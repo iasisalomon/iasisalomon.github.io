@@ -2,6 +2,7 @@
 role: "Líder de delivery, construyendo con socios"
 timeframe: "Feb 2026 – actualidad"
 outcome: "Definí el alcance, diseñé la arquitectura y revisé el delivery asistido por IA de una plataforma multi-tenant para geriátricos, con legajos de residentes, facturación y registros de enfermería, respaldada por más de 1.600 tests automatizados de la API."
+metaDescription: "Delivery asistido por IA de una plataforma multi-tenant para geriátricos: alcance, arquitectura, revisiones y más de 1.600 tests automatizados."
 ---
 
 ## El desafío

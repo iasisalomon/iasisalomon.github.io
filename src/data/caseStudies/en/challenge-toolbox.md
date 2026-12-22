@@ -2,6 +2,7 @@
 role: "Full-Stack Engineer"
 timeframe: "2022"
 outcome: "A containerized full-stack app that ingests CSV data from an external API, processes it server-side, and presents it in a React interface — built end to end."
+metaDescription: "A containerized full-stack app that downloads CSV files from an external API, cleans them on the server and shows them in a React interface."
 ---
 
 ## The challenge
@@ -16,7 +17,7 @@ Sole engineer, responsible for the whole stack — API integration, processing l
 
 ## Approach
 
-- **Back end (Node.js)** — downloads each CSV from the external API, discards malformed lines and failed downloads, and serves the clean data as JSON, with an optional filter by file name. Tested with Mocha and Chai.
+- **Back end (Node.js)** — downloaded each CSV from the external API, discarded malformed lines and failed downloads, and served the clean data as JSON, with an optional filter by file name. Tested with Mocha and Chai.
 - **Front end (React + Redux)** — modeled the processed data in a predictable state store so the UI stayed in sync as data flowed in.
 - **DevOps (Docker)** — the API and the front end each have their own Docker setup, so either one starts with a single command.
 
