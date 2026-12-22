@@ -3,8 +3,8 @@
     "slug": "axiecon-barcelona",
     "title": "AxieCon Barcelona",
     "description": {
-      "en": "Hosted and produced Sky Mavis' first global conference: a sold-out, 1,000+ attendee event in Barcelona with a $1M esports prize pool, extended to Southeast Asia via an official Manila watch party.",
-      "es": "Fui host y lideré la producción de la primera conferencia global de Sky Mavis: un evento agotado de más de 1.000 asistentes en Barcelona, con US$1M en premios de esports, que llegó al sudeste asiático con una watch party oficial en Manila."
+      "en": "Hosted and produced Sky Mavis' first global conference: sold out, 1,000+ attendees, a $1M esports prize pool and a watch party in Manila.",
+      "es": "Fui host y lideré la producción de la primera conferencia global de Sky Mavis: agotada, más de 1.000 asistentes y US$1M en premios de esports."
     },
     "image": "/images/gallery/axiecon/sebastian-pozzo-portrait.webp",
     "date": "2022-09-01",
@@ -87,8 +87,8 @@
       "es": "Deploys autoalojados"
     },
     "description": {
-      "en": "Ran multiple production web apps on a single VPS, routing subdomains through Nginx Proxy Manager with automated SSL (Let's Encrypt) and DNS management.",
-      "es": "Mantuve varias aplicaciones web en producción en un solo VPS, ruteando subdominios con Nginx Proxy Manager, con SSL automático (Let's Encrypt) y gestión de DNS."
+      "en": "Several production web apps on one VPS: Nginx Proxy Manager, automated SSL and DNS.",
+      "es": "Varias apps en producción en un VPS: Nginx Proxy Manager, SSL automático y DNS."
     },
     "category": "software-engineering",
     "skills": [
@@ -106,7 +106,7 @@
     "title": "Toolbox",
     "description": {
       "en": "Full-stack application that processes CSV files from an external API. Built with Node.js, React, and Docker.",
-      "es": "Aplicación full-stack que procesa archivos CSV de una API externa. Hecha con Node.js, React y Docker."
+      "es": "App full-stack que procesa CSV de una API externa, con Node.js, React y Docker."
     },
     "date": "2022-09-01",
     "category": "software-engineering",
@@ -133,8 +133,8 @@
     "slug": "calliv",
     "title": "Calliv",
     "description": {
-      "en": "Web tool that turns a lab plate reading into a calibration curve fitted with TensorFlow.js. Two live versions: Vue, and Nuxt with Vuex.",
-      "es": "Herramienta web que convierte la lectura de una placa de laboratorio en una curva de calibración ajustada con TensorFlow.js. Dos versiones publicadas: Vue y Nuxt con Vuex."
+      "en": "Turns a lab plate reading into a calibration curve with TensorFlow.js. Two live versions.",
+      "es": "Convierte la lectura de una placa en una curva de calibración con TensorFlow.js."
     },
     "date": "2021-10-01",
     "category": "software-engineering",
@@ -185,8 +185,8 @@
     "slug": "challenge-code-care",
     "title": "Code Care",
     "description": {
-      "en": "Vue.js application that reads input line by line and identifies characters appearing exactly twice. Built with Vuex for state management.",
-      "es": "Aplicación en Vue.js que lee una entrada línea por línea e identifica los caracteres que aparecen exactamente dos veces. Usa Vuex para el manejo de estado."
+      "en": "Vue app that reads input line by line and finds characters that appear exactly twice.",
+      "es": "App en Vue que lee línea por línea y halla los caracteres que aparecen dos veces."
     },
     "date": "2021-10-01",
     "category": "software-engineering",
@@ -211,8 +211,8 @@
     "slug": "challenge-bravo-care",
     "title": "Bravo Care",
     "description": {
-      "en": "Full-stack application with PostgreSQL database, Express API for data querying and transformation, and React frontend for displaying results.",
-      "es": "Aplicación full-stack con base de datos PostgreSQL, una API en Express para consultar y transformar los datos y un frontend en React para mostrar los resultados."
+      "en": "Full-stack app: a PostgreSQL database, an Express API and a React front end.",
+      "es": "App full-stack: base PostgreSQL, API en Express y frontend en React."
     },
     "date": "2022-10-01",
     "category": "software-engineering",
@@ -239,8 +239,8 @@
     "slug": "mtg-top8-scraper",
     "title": "MTG Top8 Scraper",
     "description": {
-      "en": "Automated web scraper built with Puppeteer to collect and analyze Magic: The Gathering tournament data from MTGTop8.",
-      "es": "Scraper automatizado hecho con Puppeteer para recolectar y analizar datos de torneos de Magic: The Gathering de MTGTop8."
+      "en": "Puppeteer scraper that collects and analyzes Magic: The Gathering tournament data.",
+      "es": "Scraper en Puppeteer que analiza datos de torneos de Magic: The Gathering."
     },
     "date": "2022-11-01",
     "category": "software-engineering",
