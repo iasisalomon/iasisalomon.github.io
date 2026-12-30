@@ -298,8 +298,8 @@
       "es": "Portal de personal"
     },
     "description": {
-      "en": "A company portal that grew out of an access-clock dashboard: people records, onboarding, permissions and hours in one place, with every change logged.",
-      "es": "Portal de empresa que nació del panel de un reloj de accesos: fichas, onboarding, permisos y horas en un solo lugar, con cada cambio registrado."
+      "en": "A company portal that grew out of an access-clock dashboard: people records, hours, leave requests and training attendance, with changes logged.",
+      "es": "Portal de empresa que nació del panel de un reloj de accesos: fichas, horas, solicitudes y asistencia a entrenamientos, con los cambios registrados."
     },
     "image": "/images/gallery/personnel-portal/home.webp",
     "date": "2026-12-01",

@@ -1,8 +1,8 @@
 ---
 role: "Desarrollador (de punta a punta)"
 timeframe: "2026"
-outcome: "El panel de un reloj de accesos creció hasta ser un portal con la persona como centro: ficha, onboarding, permisos y horas en un solo lugar, con cada cambio registrado y sin sumar un servidor propio."
-metaDescription: "Un portal de empresa centrado en la persona: ficha, onboarding, permisos y horas, con Vue, Cloudflare Workers y Supabase, y cada cambio registrado."
+outcome: "El panel de un reloj de accesos creció hasta ser un portal con la persona como centro: ficha, horas, solicitudes y entrenamientos en un solo lugar, con cada cambio registrado y sin sumar un servidor propio."
+metaDescription: "Un portal de empresa centrado en la persona: ficha, horas, solicitudes y entrenamientos, con Vue, Cloudflare Workers y Supabase, y cada cambio registrado."
 heroImageAlt: "Inicio del portal con horas trabajadas, turnos, pendientes y un gráfico de horas por día"
 gallery:
   - src: "/images/gallery/personnel-portal/home.webp"
@@ -38,6 +38,18 @@ gallery:
   - src: "/images/gallery/personnel-portal/my-punches.webp"
     alt: "Vista de celular con las fichadas propias de una persona"
     caption: "En el celular, cada persona consulta sus propias horas"
+  - src: "/images/gallery/personnel-portal/training-board.webp"
+    alt: "Tabla de personas por deporte con fechas de entrenamiento en verde, amarillo y rojo"
+    caption: "Entrenamientos: la última fecha de cada persona por deporte, con color según elegibilidad"
+  - src: "/images/gallery/personnel-portal/training-attendance.webp"
+    alt: "Pantalla de asistencia de un deporte y fecha con seis personas marcadas"
+    caption: "Asistencia: se elige deporte y fecha y se marca quién fue"
+  - src: "/images/gallery/personnel-portal/my-training.webp"
+    alt: "Vista de celular con la elegibilidad de una persona por deporte"
+    caption: "En el celular, cada persona ve a qué deportes es elegible"
+  - src: "/images/gallery/personnel-portal/requests.webp"
+    alt: "Listado de solicitudes con su estado y botones para aprobar y rechazar"
+    caption: "Solicitudes: las pendientes primero, se aprueban o rechazan con un comentario"
   - src: "/images/gallery/personnel-portal/home-light.webp"
     alt: "Inicio del portal en tema claro"
     caption: "Tema claro"
@@ -55,7 +67,9 @@ Empezó como [Anviz Cloud Sync](/es/projects/anviz-cloud-sync/): llevar a la nub
 - **Onboarding:** muestra qué le falta a cada persona y lleva a donde se completa. No guarda estado: se calcula cada vez.
 - **Acceso y permisos:** contraseña temporal, permisos por módulo y un administrador general que no se puede quedar sin reemplazo.
 - **Reloj:** fichadas, jornadas, marcas a revisar, usuarios del equipo y cambios, con las horas del equipo como origen.
-- **Mi perfil:** cada persona completa sus datos y consulta sus fichadas, también desde el celular.
+- **Solicitudes:** vacaciones, retiro anticipado y otros pedidos, que un administrador aprueba o rechaza, con avisos por mail y un recordatorio diario de lo que empieza ese día.
+- **Entrenamientos:** asistencia por deporte y fecha, y un semáforo de elegibilidad calculado con la última asistencia de cada persona, con badges en su ficha y exportación del historial a CSV.
+- **Mi legajo:** cada persona completa sus datos y consulta sus fichadas, solicitudes y entrenamientos, también desde el celular.
 
 ![Una fichada corregida con su historial abierto, hasta la hora original del reloj](/images/gallery/personnel-portal/punch-history.webp)
 
@@ -69,6 +83,7 @@ El front (Vue 3 y Quasar) y la API (Express) son dos Cloudflare Workers. Para el
 | --- | --- |
 | Una app por módulos, con la persona en el centro | Cada módulo tiene sus tablas y consume lo de otro solo por un contrato publicado |
 | Contraseñas y bloqueo en Postgres | El plan gratis de Workers da 10 ms de CPU por pedido, y bcrypt no entra |
+| La elegibilidad se calcula, no se guarda | Sale de la fecha de la última asistencia: corregir la asistencia corrige el color |
 | Auditoría por trigger | El cambio y su registro entran juntos, sin depender de que la API se acuerde |
 | Acceso a la base solo desde la API | RLS activado y sin policies: el navegador nunca habla con la base |
 | El contrato con el agente no cambia | Un usuario cargado a mano en el reloj no puede romper la sincronización |
@@ -81,7 +96,8 @@ El front (Vue 3 y Quasar) y la API (Express) son dos Cloudflare Workers. Para el
 | API | Express 5 en Cloudflare Workers, Zod, JWT |
 | Datos | Supabase: Postgres, funciones y triggers |
 | Reloj | Agente en Python sobre el protocolo binario del equipo |
+| Correo | Envío de mails de Cloudflare y un Cron Trigger diario |
 | Pruebas | Vitest, con Postgres en memoria (PGlite) |
 | Desarrollo | Asistido con Claude Code |
 
-Los módulos de personas y reloj están hechos, con alrededor de 400 tests entre la API y el front. Los módulos de capacitación y de órdenes de trabajo están planificados, pero todavía no construidos.
+Los módulos de personas, reloj y solicitudes están hechos, con casi 500 tests entre la API y el front. El de entrenamientos es el más nuevo: está construido y le faltan los tests. Un módulo de órdenes de trabajo está planificado, pero todavía no construido.
