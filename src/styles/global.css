@@ -545,3 +545,15 @@ html:has(.home-screens) {
         font-size: 1.1rem;
     }
 }
+
+/* Glossary tooltips: the inverse of the page (light on dark, dark on light)
+   and solid, so they stand out in both themes. */
+.tooltip {
+    --bs-tooltip-opacity: 1;
+    --bs-tooltip-bg: var(--color-heading);
+    --bs-tooltip-color: var(--color-bg);
+    --bs-tooltip-max-width: 260px;
+    --bs-tooltip-padding-x: 0.75rem;
+    --bs-tooltip-padding-y: 0.5rem;
+    filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.35));
+}
