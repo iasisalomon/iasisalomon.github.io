@@ -5,7 +5,7 @@ import { useTranslations } from '../i18n';
 // Bootstrap is linked by URL rather than imported: Astro orders imported CSS
 // by its own rules (page styles can land first), and every one of our styles
 // must come after Bootstrap's to override it.
-import bootstrapCss from 'bootstrap/dist/css/bootstrap.min.css?url';
+import bootstrapCss from '../styles/bootstrap.scss?url';
 import '../styles/global.css';
 
 // The page's SEO head (see SEO.astro for each prop); title and description

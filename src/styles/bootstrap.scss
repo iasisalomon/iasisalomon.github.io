@@ -1,0 +1,35 @@
+// Bootstrap, trimmed to what the site uses. Built with Sass 1.x: Bootstrap 5.3 doesn't compile with 2.x.
+// A class from a part that isn't
+// here does nothing: add its import, or its utility to $kept.
+@import 'bootstrap/scss/functions';
+@import 'bootstrap/scss/variables';
+@import 'bootstrap/scss/variables-dark';
+@import 'bootstrap/scss/maps';
+@import 'bootstrap/scss/mixins';
+@import 'bootstrap/scss/utilities';
+
+$kept: 'align-items', 'background-color', 'background-opacity', 'color', 'display', 'flex-direction', 'flex-grow',
+	'flex-wrap', 'font-weight', 'gap', 'height', 'justify-content', 'margin', 'margin-x', 'margin-y', 'margin-top',
+	'margin-end', 'margin-bottom', 'margin-start', 'order', 'overflow', 'padding', 'padding-x', 'padding-y',
+	'position', 'rounded', 'text-align', 'text-opacity', 'width';
+
+@each $name in map-keys($utilities) {
+	@if not index($kept, $name) {
+		$utilities: map-remove($utilities, $name);
+	}
+}
+
+@import 'bootstrap/scss/root';
+@import 'bootstrap/scss/reboot';
+@import 'bootstrap/scss/type';
+@import 'bootstrap/scss/images';
+@import 'bootstrap/scss/containers';
+@import 'bootstrap/scss/grid';
+@import 'bootstrap/scss/buttons';
+@import 'bootstrap/scss/transitions';
+@import 'bootstrap/scss/nav';
+@import 'bootstrap/scss/navbar';
+@import 'bootstrap/scss/badge';
+@import 'bootstrap/scss/tooltip';
+@import 'bootstrap/scss/helpers';
+@import 'bootstrap/scss/utilities/api';
