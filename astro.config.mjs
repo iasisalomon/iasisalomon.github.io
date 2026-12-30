@@ -30,7 +30,7 @@ export default defineConfig({
     },
     integrations: [
         sitemap({
-            filter: (page) => !page.includes("404"),
+            filter: (page) => !page.includes("404") && !page.includes("/timeline/"),
             // Adds hreflang alternates between /x/ and /es/x/.
             i18n: { defaultLocale: "en", locales: { en: "en", es: "es" } },
         }),

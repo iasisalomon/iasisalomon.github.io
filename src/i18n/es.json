@@ -52,6 +52,21 @@
     "viewAll": "Ver todos los trabajos",
     "readCaseStudy": "Leer el caso de estudio"
   },
+  "timeline": {
+    "life": "Vida",
+    "post": "Leer lo que escribí",
+    "pageTitle": "Línea de tiempo | Iasi Salomon",
+    "pageDescription": "Puestos, proyectos y formación de Iasi Salomon, por fecha.",
+    "heading": "Línea de tiempo",
+    "lead": "La versión larga: trabajos, proyectos, estudios y lo que pasó en el medio. Abrí una entrada para ver más.",
+    "languagesLabel": "Idiomas",
+    "languages": "español (nativo), inglés (competente), italiano (básico)",
+    "filterLabel": "Filtrar la línea de tiempo",
+    "work": "Trabajo",
+    "project": "Proyectos",
+    "education": "Formación",
+    "caseStudy": "Leer el caso de estudio"
+  },
   "projects": {
     "pageTitle": "Trabajos | Iasi Salomon",
     "pageDescription": "Proyectos de Iasi Salomon: casos de estudio de operaciones de delivery, automatización y eventos, y trabajo práctico de ingeniería con su código.",
@@ -110,6 +125,7 @@
     "offerLabel": "En qué puedo ayudar"
   },
   "footer": {
+    "timeline": "¿Querés saber mi historia?",
     "heading": "Pie de página",
     "blogCategories": "Categorías del blog",
     "socials": "Redes sociales",

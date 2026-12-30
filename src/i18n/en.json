@@ -52,6 +52,21 @@
     "viewAll": "View all work",
     "readCaseStudy": "Read the case study"
   },
+  "timeline": {
+    "life": "Life",
+    "post": "Read what I wrote",
+    "pageTitle": "Timeline | Iasi Salomon",
+    "pageDescription": "Roles, projects and education of Iasi Salomon, by date.",
+    "heading": "Timeline",
+    "lead": "The long version: jobs, projects, studies and the things that happened in between. Open an entry to see more.",
+    "languagesLabel": "Languages",
+    "languages": "Spanish (native), English (proficient), Italian (basic)",
+    "filterLabel": "Filter the timeline",
+    "work": "Work",
+    "project": "Projects",
+    "education": "Education",
+    "caseStudy": "Read the case study"
+  },
   "projects": {
     "pageTitle": "Work | Iasi Salomon",
     "pageDescription": "Projects by Iasi Salomon: case studies in delivery operations, automation and events, and hands-on engineering work with its code.",
@@ -110,6 +125,7 @@
     "offerLabel": "What I can help with"
   },
   "footer": {
+    "timeline": "Curious about my story?",
     "heading": "Site footer",
     "blogCategories": "Blog categories",
     "socials": "Social profiles",

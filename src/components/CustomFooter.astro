@@ -54,6 +54,7 @@ const socials = [
       </p>
       <p class="site-footer__links mb-0">
         <a href={LINKS.email}>{LINKS.emailAddress}</a>
+        <a href={localePath(lang, '/timeline/')}>{t('footer.timeline')}</a>
         <a href={rss}><Icon name="fa6-solid:rss" class="me-1" aria-hidden="true" />RSS</a>
       </p>
     </div>
@@ -144,6 +145,8 @@ const socials = [
 
   .site-footer__links {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1.25rem;
   }
 

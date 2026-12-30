@@ -1,0 +1,233 @@
+---
+// The timeline, in either language (src/pages/timeline.astro and its es/ twin):
+// roles, case studies and education by date. Unlisted on purpose: no page links
+// to it, it is noindex and it stays out of the sitemap (astro.config.mjs).
+import MainLayout from '../layouts/MainLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import CustomFooter from '../components/CustomFooter.astro';
+import { formatRange, getCaseStudiesIn, getEducation, getExperience, getMilestones, getPostList } from '../data/queries';
+import { everyLocale, formatDate, localePath, useTranslations, type Locale } from '../i18n';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const alternates = everyLocale('/timeline/');
+const month = (ym: string) => formatDate(new Date(`${ym}-01`), lang, { month: 'short', year: 'numeric' });
+
+interface Entry {
+  type: 'work' | 'project' | 'education' | 'life';
+  /** YYYY-MM the entry is sorted by. */
+  sort: string;
+  dates: string;
+  title: string;
+  subtitle?: string;
+  bullets?: string[];
+  link?: string;
+  linkLabel?: string;
+}
+
+const [roles, studies, education, milestones, posts] = await Promise.all([
+  getExperience(lang),
+  getCaseStudiesIn(lang),
+  getEducation(),
+  getMilestones(lang),
+  getPostList(lang),
+]);
+
+const entries: Entry[] = [
+  ...roles.map((r) => ({
+    type: 'work' as const,
+    sort: r.start,
+    dates: formatRange(r.start, r.end, lang),
+    title: r.title,
+    subtitle: r.organization,
+    bullets: r.bullets,
+  })),
+  ...studies.map((s) => ({
+    type: 'project' as const,
+    sort: s.project.date.slice(0, 7),
+    dates: month(s.project.date.slice(0, 7)),
+    title: s.project.title,
+    bullets: [s.project.description],
+    link: s.href,
+    linkLabel: t('timeline.caseStudy'),
+  })),
+  ...milestones.map((m) => ({
+    type: 'life' as const,
+    sort: m.date,
+    dates: month(m.date),
+    title: m.title,
+    bullets: [m.text],
+    link: posts.find((p) => p.slug === m.post)?.href,
+    linkLabel: t('timeline.post'),
+  })),
+  ...education.map((e) => ({
+    type: 'education' as const,
+    sort: e.date,
+    dates: month(e.date),
+    title: e.title,
+    subtitle: e.issuer,
+  })),
+].sort((a, b) => b.sort.localeCompare(a.sort));
+
+const page = localePath(lang, '/timeline/');
+const filters = [
+  { id: 'all', label: t('nav.all') },
+  { id: 'work', label: t('timeline.work') },
+  { id: 'project', label: t('timeline.project') },
+  { id: 'education', label: t('timeline.education') },
+  { id: 'life', label: t('timeline.life') },
+];
+const typeLabel = Object.fromEntries(filters.map((f) => [f.id, f.label]));
+---
+
+<MainLayout title={t('timeline.pageTitle')} description={t('timeline.pageDescription')} lang={lang} alternates={alternates} noindex>
+  <Navbar lang={lang} alternates={alternates} />
+
+  <main id="main-content" class="archive">
+    <div class="container timeline-container">
+      <header class="archive-header">
+        <h1 class="archive-title">{t('timeline.heading')}</h1>
+        <p class="archive-lead">{t('timeline.lead')}</p>
+        <p class="languages"><strong>{t('timeline.languagesLabel')}:</strong> {t('timeline.languages')}</p>
+      </header>
+
+      <nav class="filter-tabs" aria-label={t('timeline.filterLabel')} data-filter-param="type">
+        {filters.map((f) => (
+          <a class="filter-tab" href={f.id === 'all' ? page : `${page}?type=${f.id}`} data-filter={f.id}>{f.label}</a>
+        ))}
+      </nav>
+
+      <ol class="timeline">
+        {entries.map((e) => (
+          <li class={`entry entry--${e.type}`} data-filter-value={e.type}>
+            <p class="meta">
+              <span class="dates">{e.dates}</span>
+              <span class="kind">{typeLabel[e.type]}</span>
+            </p>
+            {e.bullets ? (
+              <details>
+                <summary>
+                  <h2>{e.title}{e.subtitle && <span class="subtitle">, {e.subtitle}</span>}</h2>
+                </summary>
+                <ul>
+                  {e.bullets.map((b) => <li>{b}</li>)}
+                </ul>
+                {e.link && <a href={e.link}>{e.linkLabel}</a>}
+              </details>
+            ) : (
+              <h2>{e.title}{e.subtitle && <span class="subtitle">, {e.subtitle}</span>}</h2>
+            )}
+          </li>
+        ))}
+      </ol>
+    </div>
+  </main>
+
+  <CustomFooter lang={lang} />
+</MainLayout>
+
+<script>
+  import { initArchiveFilter } from '../utils/archiveFilter';
+
+  initArchiveFilter();
+</script>
+
+<style>
+  .timeline-container {
+    max-width: var(--content-width);
+  }
+
+  .languages {
+    color: var(--color-text-secondary);
+  }
+
+  .timeline {
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+  }
+
+  /* The line is each entry's left border, so filtering never leaves gaps. */
+  .entry {
+    position: relative;
+    border-left: 2px solid var(--color-border-strong);
+    padding: 0 0 1.75rem 1.5rem;
+  }
+
+  .entry::before {
+    content: '';
+    position: absolute;
+    left: -7px;
+    top: 0.35rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--color-accent);
+    background: var(--color-bg);
+    transition: background 0.2s ease;
+  }
+
+  .entry:hover::before,
+  .entry:has(details[open])::before {
+    background: var(--color-accent);
+  }
+
+  .entry--education::before {
+    border-radius: 2px;
+  }
+
+  .meta {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 0.25rem;
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+  }
+
+  .kind {
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+
+  h2 {
+    display: inline;
+    font-size: 1.05rem;
+    margin: 0;
+  }
+
+  .subtitle {
+    font-weight: 400;
+  }
+
+  summary {
+    cursor: pointer;
+  }
+
+  details ul {
+    margin: 0.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+  }
+
+  details a {
+    color: var(--color-accent);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    details[open] > :not(summary) {
+      animation: unfold 0.25s ease;
+    }
+  }
+
+  @keyframes unfold {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+  }
+</style>

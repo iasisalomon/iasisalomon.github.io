@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "wrote-about-axie",
+    "date": "2022-01",
+    "title": { "en": "A direct message that got too long", "es": "Un mensaje directo que se hizo demasiado largo" },
+    "text": {
+      "en": "A frustrated player wrote to me on Twitter. My answer kept growing until it turned into an article about Axie's economy.",
+      "es": "Un jugador frustrado me escribió por Twitter. La respuesta creció tanto que terminó siendo un artículo sobre la economía de Axie."
+    },
+    "post": "axie-thoughts-1"
+  },
+  {
+    "slug": "einstein-prize",
+    "date": "2016-06",
+    "title": { "en": "I won an essay contest about Einstein", "es": "Gané un concurso de ensayos sobre Einstein" },
+    "text": {
+      "en": "First prize in the university category of the Concurso Einstein. I wrote it by reading him against today, through conversations with my father.",
+      "es": "Primer premio en la categoría universitaria del Concurso Einstein. Lo escribí leyéndolo desde el presente, conversando con mi padre."
+    },
+    "post": "einstein-2016"
+  },
+  {
+    "slug": "met-a-nobel-laureate",
+    "date": "2009-11",
+    "title": { "en": "I talked with a Nobel laureate", "es": "Conversé con un premio Nobel" },
+    "text": {
+      "en": "Robert Aumann, Nobel Prize for his work on game theory, came to speak at the Rosario Board of Trade.",
+      "es": "Robert Aumann, Nobel por su trabajo en teoría de juegos, vino a dar una conferencia a la Bolsa de Comercio de Rosario."
+    }
+  }
+]

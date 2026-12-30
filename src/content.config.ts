@@ -152,6 +152,23 @@ const experience = defineCollection({
 	}),
 });
 
+// Courses and certificates, shown on the timeline. Titles stay as issued.
+const education = defineCollection({
+	loader: file('src/data/education.json'),
+	schema: z.object({
+		slug,
+		title: z.string().min(1),
+		issuer: z.string().min(1),
+		date: yearMonth,
+	}),
+});
+
+// Personal moments, shown only on the timeline. `post` is a blog post's file name.
+const milestones = defineCollection({
+	loader: file('src/data/milestones.json'),
+	schema: z.object({ slug, date: yearMonth, title: text, text, post: z.string().optional() }),
+});
+
 const testimonials = defineCollection({
 	loader: orderedJson('src/data/testimonials.json'),
 	schema: z.object({
@@ -180,4 +197,4 @@ const organizations = defineCollection({
 	}),
 });
 
-export const collections = { blog, caseStudies, projects, experience, testimonials, organizations };
+export const collections = { blog, caseStudies, projects, experience, education, milestones, testimonials, organizations };

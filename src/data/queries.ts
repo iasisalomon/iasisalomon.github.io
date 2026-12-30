@@ -117,6 +117,14 @@ export async function getFeaturedExperience(lang: Locale): Promise<Role[]> {
   return (await getExperience(lang)).filter((r) => r.featured);
 }
 
+export async function getEducation() {
+  return (await getCollection('education')).map((e) => e.data);
+}
+
+export async function getMilestones(lang: Locale) {
+  return (await getCollection('milestones')).map((e) => resolve(e.data, lang));
+}
+
 /** "Jan 2026 – Present" from YYYY-MM dates. */
 export function formatRange(start: string, end: string | undefined, lang: Locale): string {
   const month = (ym: string) => formatDate(new Date(`${ym}-01`), lang, { month: 'short', year: 'numeric' });
