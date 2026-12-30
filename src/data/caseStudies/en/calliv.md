@@ -2,6 +2,25 @@
 role: "Developer (personal project)"
 timeframe: "2021–2022, revisited in 2026"
 outcome: "A web tool that turns a lab plate reading into a fitted calibration curve. Two versions are live: the original Vue app and a rewrite in Nuxt with Vuex."
+gallery:
+  - src: "/images/gallery/calliv/v1-upload.webp"
+    alt: "Version 1: table with the raw readings of the uploaded CSV"
+    caption: "Version 1: the uploaded CSV, as the reader exports it"
+  - src: "/images/gallery/calliv/v1-matrix.webp"
+    alt: "Version 1: plate matrix with rows A to H and columns 1 to 4"
+    caption: "Version 1: the plate as a matrix, adjusted to zero"
+  - src: "/images/gallery/calliv/v1-curve.webp"
+    alt: "Version 1: scatter of the standards with a fitted blue line"
+    caption: "Version 1: the fitted line, drawn with p5.js, with its equation and R²"
+  - src: "/images/gallery/calliv/v2-average.webp"
+    alt: "Version 2: table with three readings per well and their average"
+    caption: "Version 2: three readings per well and their average"
+  - src: "/images/gallery/calliv/v2-matrixes.webp"
+    alt: "Version 2: concentration of each standard above the plate matrix"
+    caption: "Version 2: the standard concentrations and the plate matrix"
+  - src: "/images/gallery/calliv/v2-graphs.webp"
+    alt: "Version 2: chart of the standards with the linear regression and its equation"
+    caption: "Version 2: the regression fitted with TensorFlow.js, drawn with Highcharts"
 ---
 
 ## The problem
